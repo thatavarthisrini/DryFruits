@@ -1,0 +1,22 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "Dart-Code.dart-code",
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.rulers": [80, 120]
+  },
+  "dart.lintProblems": true,
+  "dart.flutterSdkPath": "${workspaceFolder}/../flutter",
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    ".dart_tool": true,
+    "build": true,
+    ".packages": true
+  },
+  "files.exclude": {
+    ".dart_tool": true,
+    ".packages": true
+  }
+}
